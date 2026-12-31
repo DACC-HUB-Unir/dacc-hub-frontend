@@ -6,6 +6,8 @@
   --bg-input: #AC7FC1;
   --bg-apoio: #C195D6;
   --bg-botao: #D7ABEB;
+  --bg-barra: #815298;
+  --borda-sutil: #AC7FC1;
   --texto-principal: #FFFFFF;
   --texto-suave: #F3E8F9;
   --erro: #FFE4E6;
@@ -18,6 +20,8 @@
     --bg-input: #380942;
     --bg-apoio: #490C57;
     --bg-botao: #5A0F6B;
+    --bg-barra: #AC7FC1;
+    --borda-sutil: #380942;
     --texto-principal: #FFFFFF;
     --texto-suave: #DFC8E8;
     --erro: #FDA4AF;
