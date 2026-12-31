@@ -84,6 +84,7 @@ export function FormularioCadastro() {
         email: emailCadastrado,
         codigo: dados.codigo,
       });
+      // eslint-disable-next-line
       window.location.assign("/dashboard-dev");
     } catch {
       // Erro exibido por mutacaoCodigo.error
